@@ -26,3 +26,4 @@ docker compose down
 ```
 
 `docker compose down` keeps the database volume. To permanently remove the database as well, run `docker compose down --volumes`.
+# Strategix Africa
