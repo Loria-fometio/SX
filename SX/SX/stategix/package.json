@@ -11,7 +11,7 @@
   "dependencies": {
     "@types/better-sqlite3": "^9.6.0",
     "better-sqlite3": "^13.0.3",
-    "next": "16.3.3",
+    "next": "^15.5.29",
     "next-intl": "^4.14.2",
     "react": "19.2.8",
     "react-dom": "19.2.8"
